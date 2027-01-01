@@ -1,0 +1,843 @@
+{
+  "company": "Tarangini Packaging Private Limited",
+  "data_note": "Made-up data",
+  "currency_unit": "lakhs",
+  "kpis": {
+    "latest": {
+      "financial_year": "2024-25",
+      "id": "S1266",
+      "filed": "2025-10-30",
+      "unit": "lakhs",
+      "revenue": 1124.6,
+      "profit": 102.3,
+      "revenue_lakhs": 1124.6,
+      "profit_lakhs": 102.3
+    },
+    "raw_records": 19,
+    "clean_records": 18,
+    "missing_filings": 7,
+    "review_flags": 7,
+    "duplicates_removed": 1,
+    "revisions": 1
+  },
+  "story": [
+    {
+      "financial_year": "2016-17",
+      "type": "loss",
+      "tags": [
+        "loss"
+      ],
+      "headline": "Loss recorded",
+      "text": "Revenue was ₹18.40 lakh with a loss of ₹3.10 lakh. There is no earlier year next to it to compare.",
+      "filing_id": "S1014",
+      "revenue_lakhs": 18.4,
+      "profit_lakhs": -3.1,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2017-18",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth",
+        "unusual"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹96.40 lakh with a profit of ₹4.10 lakh. Revenue rose 423.9% from the year before. This year is flagged for review.",
+      "filing_id": "S1042",
+      "revenue_lakhs": 96.4,
+      "profit_lakhs": 4.1,
+      "revenue_change_pct": 423.9,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue up 5.2 times: 18.4 to 96.4 lakhs",
+          "severity": "Review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2018-19",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹2.15 crore with a profit of ₹18.20 lakh. Revenue rose 122.7% from the year before.",
+      "filing_id": "S1081",
+      "revenue_lakhs": 214.7,
+      "profit_lakhs": 18.2,
+      "revenue_change_pct": 122.7,
+      "flags": []
+    },
+    {
+      "financial_year": "2019-20",
+      "type": "loss",
+      "tags": [
+        "loss",
+        "decline",
+        "unusual"
+      ],
+      "headline": "Loss with revenue decline",
+      "text": "Revenue was ₹1.98 crore with a loss of ₹22.60 lakh. Revenue fell 7.6% from the year before. This year is flagged for review.",
+      "filing_id": "S1129",
+      "revenue_lakhs": 198.3,
+      "profit_lakhs": -22.6,
+      "revenue_change_pct": -7.6,
+      "flags": [
+        {
+          "check": "profit_to_loss",
+          "detail": "Profit 18.2 to -22.6 lakhs",
+          "severity": "Review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2020-21",
+      "type": "missing",
+      "tags": [
+        "missing"
+      ],
+      "headline": "No accounts in the dataset",
+      "text": "Accounts for 2020-21 were not found. No figure is estimated.",
+      "filing_id": null,
+      "revenue_lakhs": null,
+      "profit_lakhs": null,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2021-22",
+      "type": "profit",
+      "tags": [
+        "profit"
+      ],
+      "headline": "Profit recorded",
+      "text": "Revenue was ₹4.13 crore with a profit of ₹29.80 lakh. There is no earlier year next to it to compare.",
+      "filing_id": "S1171",
+      "revenue_lakhs": 412.9,
+      "profit_lakhs": 29.8,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2022-23",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹6.38 crore with a profit of ₹54.00 lakh. Revenue rose 54.5% from the year before.",
+      "filing_id": "S1204",
+      "revenue_lakhs": 638.0,
+      "profit_lakhs": 54.0,
+      "revenue_change_pct": 54.5,
+      "flags": []
+    },
+    {
+      "financial_year": "2023-24",
+      "type": "check",
+      "tags": [
+        "profit",
+        "unusual"
+      ],
+      "headline": "Please check this figure",
+      "text": "Revenue was ₹8.91 lakh with a profit of ₹0.77 lakh. This year is flagged for review. The filed value may use a different unit. It is shown as filed.",
+      "filing_id": "S1239",
+      "revenue_lakhs": 8.91,
+      "profit_lakhs": 0.77,
+      "revenue_change_pct": null,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue down 71.6 times: 638.0 to 8.91 lakhs",
+          "severity": "Review"
+        },
+        {
+          "check": "possible_unit_error",
+          "detail": "Filed as 8.91 lakhs; 891.00 would fit nearby years. Check the original filing",
+          "severity": "High priority review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2024-25",
+      "type": "profit",
+      "tags": [
+        "profit",
+        "unusual"
+      ],
+      "headline": "Profit recorded",
+      "text": "Revenue was ₹11.25 crore with a profit of ₹1.02 crore. This year is flagged for review. It is not compared with the year before, which needs checking.",
+      "filing_id": "S1266",
+      "revenue_lakhs": 1124.6,
+      "profit_lakhs": 102.3,
+      "revenue_change_pct": null,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue up 126.2 times: 8.91 to 1124.6 lakhs",
+          "severity": "Review"
+        }
+      ]
+    }
+  ],
+  "story_summary": {
+    "years_covered": 9,
+    "years_with_accounts": 8,
+    "loss_years": [
+      "2016-17",
+      "2019-20"
+    ],
+    "missing_years": [
+      "2020-21"
+    ],
+    "years_to_review": [
+      "2017-18",
+      "2019-20",
+      "2023-24",
+      "2024-25"
+    ]
+  },
+  "financials": [
+    {
+      "financial_year": "2016-17",
+      "id": "S1014",
+      "filed": "2017-10-28",
+      "unit": "rupees",
+      "revenue": 1840000.0,
+      "profit": -310000.0,
+      "revenue_lakhs": 18.4,
+      "profit_lakhs": -3.1
+    },
+    {
+      "financial_year": "2017-18",
+      "id": "S1042",
+      "filed": "2018-10-30",
+      "unit": "lakhs",
+      "revenue": 96.4,
+      "profit": 4.1,
+      "revenue_lakhs": 96.4,
+      "profit_lakhs": 4.1
+    },
+    {
+      "financial_year": "2018-19",
+      "id": "S1081",
+      "filed": "2019-10-29",
+      "unit": "lakhs",
+      "revenue": 214.7,
+      "profit": 18.2,
+      "revenue_lakhs": 214.7,
+      "profit_lakhs": 18.2
+    },
+    {
+      "financial_year": "2019-20",
+      "id": "S1129",
+      "filed": "2021-01-12",
+      "unit": "lakhs",
+      "revenue": 198.3,
+      "profit": -22.6,
+      "revenue_lakhs": 198.3,
+      "profit_lakhs": -22.6
+    },
+    {
+      "financial_year": "2021-22",
+      "id": "S1171",
+      "filed": "2022-12-15",
+      "unit": "lakhs",
+      "revenue": 412.9,
+      "profit": 29.8,
+      "revenue_lakhs": 412.9,
+      "profit_lakhs": 29.8
+    },
+    {
+      "financial_year": "2022-23",
+      "id": "S1204",
+      "filed": "2023-10-29",
+      "unit": "crores",
+      "revenue": 6.38,
+      "profit": 0.54,
+      "revenue_lakhs": 638.0,
+      "profit_lakhs": 54.0
+    },
+    {
+      "financial_year": "2023-24",
+      "id": "S1239",
+      "filed": "2024-10-30",
+      "unit": "lakhs",
+      "revenue": 8.91,
+      "profit": 0.77,
+      "revenue_lakhs": 8.91,
+      "profit_lakhs": 0.77
+    },
+    {
+      "financial_year": "2024-25",
+      "id": "S1266",
+      "filed": "2025-10-30",
+      "unit": "lakhs",
+      "revenue": 1124.6,
+      "profit": 102.3,
+      "revenue_lakhs": 1124.6,
+      "profit_lakhs": 102.3
+    }
+  ],
+  "filings": [
+    {
+      "id": "S1001",
+      "form": "Incorporation",
+      "filed": "2016-07-11",
+      "financial_year": null,
+      "directors": "Meera Joshi; Arvind Rao",
+      "capital_inr": 100000,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1014",
+      "form": "Accounts",
+      "filed": "2017-10-28",
+      "financial_year": "2016-17",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "rupees",
+      "revenue": 1840000.0,
+      "profit": -310000.0,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 18.4,
+      "profit_lakhs": -3.1
+    },
+    {
+      "id": "S1015",
+      "form": "Annual return",
+      "filed": "2017-11-26",
+      "financial_year": "2016-17",
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": 2,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1042",
+      "form": "Accounts",
+      "filed": "2018-10-30",
+      "financial_year": "2017-18",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 96.4,
+      "profit": 4.1,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 96.4,
+      "profit_lakhs": 4.1
+    },
+    {
+      "id": "S1043",
+      "form": "Annual return",
+      "filed": "2018-11-29",
+      "financial_year": "2017-18",
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": 2,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1077",
+      "form": "Share allotment",
+      "filed": "2019-02-15",
+      "financial_year": null,
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": 15000,
+      "raised_inr": 4500000,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1190",
+      "form": "Loan repaid",
+      "filed": "2019-06-30",
+      "financial_year": null,
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": "Sample Bank",
+      "amount_inr": 12000000,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1081",
+      "form": "Accounts",
+      "filed": "2019-10-29",
+      "financial_year": "2018-19",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 214.7,
+      "profit": 18.2,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 214.7,
+      "profit_lakhs": 18.2
+    },
+    {
+      "id": "S1102",
+      "form": "Loan registered",
+      "filed": "2020-01-20",
+      "financial_year": null,
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": "Sample Bank",
+      "amount_inr": 12000000,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1130",
+      "form": "Director left",
+      "filed": "2020-12-02",
+      "financial_year": null,
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": "Arvind Rao",
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1131",
+      "form": "Director joined",
+      "filed": "2020-12-02",
+      "financial_year": null,
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": "Farah Khan",
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1129",
+      "form": "Accounts",
+      "filed": "2021-01-12",
+      "financial_year": "2019-20",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 198.3,
+      "profit": -22.6,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 198.3,
+      "profit_lakhs": -22.6
+    },
+    {
+      "id": "S1166",
+      "form": "Accounts",
+      "filed": "2022-10-27",
+      "financial_year": "2021-22",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 402.9,
+      "profit": 31.5,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "superseded",
+      "revenue_lakhs": 402.9,
+      "profit_lakhs": 31.5
+    },
+    {
+      "id": "S1171",
+      "form": "Accounts",
+      "filed": "2022-12-15",
+      "financial_year": "2021-22",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 412.9,
+      "profit": 29.8,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": "Revised",
+      "status": "current",
+      "revenue_lakhs": 412.9,
+      "profit_lakhs": 29.8
+    },
+    {
+      "id": "S1204",
+      "form": "Accounts",
+      "filed": "2023-10-29",
+      "financial_year": "2022-23",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "crores",
+      "revenue": 6.38,
+      "profit": 0.54,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 638.0,
+      "profit_lakhs": 54.0
+    },
+    {
+      "id": "S1205",
+      "form": "Annual return",
+      "filed": "2023-11-28",
+      "financial_year": "2022-23",
+      "directors": null,
+      "capital_inr": null,
+      "unit": null,
+      "revenue": null,
+      "profit": null,
+      "shareholders": 5,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": null,
+      "profit_lakhs": null
+    },
+    {
+      "id": "S1239",
+      "form": "Accounts",
+      "filed": "2024-10-30",
+      "financial_year": "2023-24",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 8.91,
+      "profit": 0.77,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 8.91,
+      "profit_lakhs": 0.77
+    },
+    {
+      "id": "S1266",
+      "form": "Accounts",
+      "filed": "2025-10-30",
+      "financial_year": "2024-25",
+      "directors": null,
+      "capital_inr": null,
+      "unit": "lakhs",
+      "revenue": 1124.6,
+      "profit": 102.3,
+      "shareholders": null,
+      "shares": null,
+      "raised_inr": null,
+      "lender": null,
+      "amount_inr": null,
+      "name": null,
+      "note": null,
+      "status": "current",
+      "revenue_lakhs": 1124.6,
+      "profit_lakhs": 102.3
+    }
+  ],
+  "completeness": [
+    {
+      "financial_year": "2016-17",
+      "accounts": true,
+      "annual_return": true
+    },
+    {
+      "financial_year": "2017-18",
+      "accounts": true,
+      "annual_return": true
+    },
+    {
+      "financial_year": "2018-19",
+      "accounts": true,
+      "annual_return": false
+    },
+    {
+      "financial_year": "2019-20",
+      "accounts": true,
+      "annual_return": false
+    },
+    {
+      "financial_year": "2020-21",
+      "accounts": false,
+      "annual_return": false
+    },
+    {
+      "financial_year": "2021-22",
+      "accounts": true,
+      "annual_return": false
+    },
+    {
+      "financial_year": "2022-23",
+      "accounts": true,
+      "annual_return": true
+    },
+    {
+      "financial_year": "2023-24",
+      "accounts": true,
+      "annual_return": false
+    },
+    {
+      "financial_year": "2024-25",
+      "accounts": true,
+      "annual_return": false
+    }
+  ],
+  "missing_entries": [
+    {
+      "id": "",
+      "financial_year": "2018-19",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2019-20",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2020-21",
+      "check": "missing_filing",
+      "detail": "Accounts not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2020-21",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2021-22",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2023-24",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    },
+    {
+      "id": "",
+      "financial_year": "2024-25",
+      "check": "missing_filing",
+      "detail": "Annual return not found in dataset",
+      "severity": "Review"
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "S1042",
+      "financial_year": "2017-18",
+      "check": "revenue_jump",
+      "detail": "Revenue up 5.2 times: 18.4 to 96.4 lakhs",
+      "severity": "Review"
+    },
+    {
+      "id": "S1129",
+      "financial_year": "2019-20",
+      "check": "profit_to_loss",
+      "detail": "Profit 18.2 to -22.6 lakhs",
+      "severity": "Review"
+    },
+    {
+      "id": "S1239",
+      "financial_year": "2023-24",
+      "check": "revenue_jump",
+      "detail": "Revenue down 71.6 times: 638.0 to 8.91 lakhs",
+      "severity": "Review"
+    },
+    {
+      "id": "S1239",
+      "financial_year": "2023-24",
+      "check": "possible_unit_error",
+      "detail": "Filed as 8.91 lakhs; 891.00 would fit nearby years. Check the original filing",
+      "severity": "High priority review"
+    },
+    {
+      "id": "S1266",
+      "financial_year": "2024-25",
+      "check": "revenue_jump",
+      "detail": "Revenue up 126.2 times: 8.91 to 1124.6 lakhs",
+      "severity": "Review"
+    },
+    {
+      "id": "S1190, S1102",
+      "financial_year": "",
+      "check": "event_order",
+      "detail": "'Loan repaid' (2019-06-30) is dated before 'Loan registered' (2020-01-20)",
+      "severity": "High priority review"
+    },
+    {
+      "id": "S1129",
+      "financial_year": "2019-20",
+      "check": "unusual_filing_month",
+      "detail": "Filed 2021-01-12, outside the usual months",
+      "severity": "Info"
+    }
+  ],
+  "processing_log": [
+    {
+      "id": "S1081",
+      "type": "date_format",
+      "action_or_detail": "filed = 29/10/2019"
+    },
+    {
+      "id": "S1081",
+      "type": "duplicate",
+      "action_or_detail": "Extra copy removed"
+    },
+    {
+      "id": "S1166",
+      "type": "revision",
+      "action_or_detail": "Replaced by S1171 for 2021-22"
+    },
+    {
+      "id": "S1014",
+      "type": "unit",
+      "action_or_detail": "Converted from rupees to lakhs"
+    },
+    {
+      "id": "S1204",
+      "type": "unit",
+      "action_or_detail": "Converted from crores to lakhs"
+    }
+  ]
+}

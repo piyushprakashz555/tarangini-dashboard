@@ -1,0 +1,6 @@
+id,type,action_or_detail
+S1081,date_format,filed = 29/10/2019
+S1081,duplicate,Extra copy removed
+S1166,revision,Replaced by S1171 for 2021-22
+S1014,unit,Converted from rupees to lakhs
+S1204,unit,Converted from crores to lakhs

@@ -1,0 +1,187 @@
+{
+  "company": "Tarangini Packaging Private Limited",
+  "data_note": "Made-up data",
+  "currency_unit": "lakhs",
+  "summary": {
+    "years_covered": 9,
+    "years_with_accounts": 8,
+    "loss_years": [
+      "2016-17",
+      "2019-20"
+    ],
+    "missing_years": [
+      "2020-21"
+    ],
+    "years_to_review": [
+      "2017-18",
+      "2019-20",
+      "2023-24",
+      "2024-25"
+    ]
+  },
+  "timeline": [
+    {
+      "financial_year": "2016-17",
+      "type": "loss",
+      "tags": [
+        "loss"
+      ],
+      "headline": "Loss recorded",
+      "text": "Revenue was ₹18.40 lakh with a loss of ₹3.10 lakh. There is no earlier year next to it to compare.",
+      "filing_id": "S1014",
+      "revenue_lakhs": 18.4,
+      "profit_lakhs": -3.1,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2017-18",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth",
+        "unusual"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹96.40 lakh with a profit of ₹4.10 lakh. Revenue rose 423.9% from the year before. This year is flagged for review.",
+      "filing_id": "S1042",
+      "revenue_lakhs": 96.4,
+      "profit_lakhs": 4.1,
+      "revenue_change_pct": 423.9,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue up 5.2 times: 18.4 to 96.4 lakhs",
+          "severity": "Review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2018-19",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹2.15 crore with a profit of ₹18.20 lakh. Revenue rose 122.7% from the year before.",
+      "filing_id": "S1081",
+      "revenue_lakhs": 214.7,
+      "profit_lakhs": 18.2,
+      "revenue_change_pct": 122.7,
+      "flags": []
+    },
+    {
+      "financial_year": "2019-20",
+      "type": "loss",
+      "tags": [
+        "loss",
+        "decline",
+        "unusual"
+      ],
+      "headline": "Loss with revenue decline",
+      "text": "Revenue was ₹1.98 crore with a loss of ₹22.60 lakh. Revenue fell 7.6% from the year before. This year is flagged for review.",
+      "filing_id": "S1129",
+      "revenue_lakhs": 198.3,
+      "profit_lakhs": -22.6,
+      "revenue_change_pct": -7.6,
+      "flags": [
+        {
+          "check": "profit_to_loss",
+          "detail": "Profit 18.2 to -22.6 lakhs",
+          "severity": "Review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2020-21",
+      "type": "missing",
+      "tags": [
+        "missing"
+      ],
+      "headline": "No accounts in the dataset",
+      "text": "Accounts for 2020-21 were not found. No figure is estimated.",
+      "filing_id": null,
+      "revenue_lakhs": null,
+      "profit_lakhs": null,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2021-22",
+      "type": "profit",
+      "tags": [
+        "profit"
+      ],
+      "headline": "Profit recorded",
+      "text": "Revenue was ₹4.13 crore with a profit of ₹29.80 lakh. There is no earlier year next to it to compare.",
+      "filing_id": "S1171",
+      "revenue_lakhs": 412.9,
+      "profit_lakhs": 29.8,
+      "revenue_change_pct": null,
+      "flags": []
+    },
+    {
+      "financial_year": "2022-23",
+      "type": "growth",
+      "tags": [
+        "profit",
+        "growth"
+      ],
+      "headline": "Profit with revenue growth",
+      "text": "Revenue was ₹6.38 crore with a profit of ₹54.00 lakh. Revenue rose 54.5% from the year before.",
+      "filing_id": "S1204",
+      "revenue_lakhs": 638.0,
+      "profit_lakhs": 54.0,
+      "revenue_change_pct": 54.5,
+      "flags": []
+    },
+    {
+      "financial_year": "2023-24",
+      "type": "check",
+      "tags": [
+        "profit",
+        "unusual"
+      ],
+      "headline": "Please check this figure",
+      "text": "Revenue was ₹8.91 lakh with a profit of ₹0.77 lakh. This year is flagged for review. The filed value may use a different unit. It is shown as filed.",
+      "filing_id": "S1239",
+      "revenue_lakhs": 8.91,
+      "profit_lakhs": 0.77,
+      "revenue_change_pct": null,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue down 71.6 times: 638.0 to 8.91 lakhs",
+          "severity": "Review"
+        },
+        {
+          "check": "possible_unit_error",
+          "detail": "Filed as 8.91 lakhs; 891.00 would fit nearby years. Check the original filing",
+          "severity": "High priority review"
+        }
+      ]
+    },
+    {
+      "financial_year": "2024-25",
+      "type": "profit",
+      "tags": [
+        "profit",
+        "unusual"
+      ],
+      "headline": "Profit recorded",
+      "text": "Revenue was ₹11.25 crore with a profit of ₹1.02 crore. This year is flagged for review. It is not compared with the year before, which needs checking.",
+      "filing_id": "S1266",
+      "revenue_lakhs": 1124.6,
+      "profit_lakhs": 102.3,
+      "revenue_change_pct": null,
+      "flags": [
+        {
+          "check": "revenue_jump",
+          "detail": "Revenue up 126.2 times: 8.91 to 1124.6 lakhs",
+          "severity": "Review"
+        }
+      ]
+    }
+  ]
+}

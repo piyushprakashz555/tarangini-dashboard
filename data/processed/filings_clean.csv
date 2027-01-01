@@ -1,0 +1,19 @@
+id,form,filed,financial_year,directors,capital_inr,unit,revenue,profit,shareholders,shares,raised_inr,lender,amount_inr,name,note,status,revenue_lakhs,profit_lakhs
+S1001,Incorporation,2016-07-11,,Meera Joshi; Arvind Rao,100000,,,,,,,,,,,current,,
+S1014,Accounts,2017-10-28,2016-17,,,rupees,1840000.0,-310000.0,,,,,,,,current,18.4,-3.1
+S1015,Annual return,2017-11-26,2016-17,,,,,,2,,,,,,,current,,
+S1042,Accounts,2018-10-30,2017-18,,,lakhs,96.4,4.1,,,,,,,,current,96.4,4.1
+S1043,Annual return,2018-11-29,2017-18,,,,,,2,,,,,,,current,,
+S1077,Share allotment,2019-02-15,,,,,,,,15000,4500000,,,,,current,,
+S1190,Loan repaid,2019-06-30,,,,,,,,,,Sample Bank,12000000,,,current,,
+S1081,Accounts,2019-10-29,2018-19,,,lakhs,214.7,18.2,,,,,,,,current,214.7,18.2
+S1102,Loan registered,2020-01-20,,,,,,,,,,Sample Bank,12000000,,,current,,
+S1130,Director left,2020-12-02,,,,,,,,,,,,Arvind Rao,,current,,
+S1131,Director joined,2020-12-02,,,,,,,,,,,,Farah Khan,,current,,
+S1129,Accounts,2021-01-12,2019-20,,,lakhs,198.3,-22.6,,,,,,,,current,198.3,-22.6
+S1166,Accounts,2022-10-27,2021-22,,,lakhs,402.9,31.5,,,,,,,,superseded,402.9,31.5
+S1171,Accounts,2022-12-15,2021-22,,,lakhs,412.9,29.8,,,,,,,Revised,current,412.9,29.8
+S1204,Accounts,2023-10-29,2022-23,,,crores,6.38,0.54,,,,,,,,current,638.0,54.0
+S1205,Annual return,2023-11-28,2022-23,,,,,,5,,,,,,,current,,
+S1239,Accounts,2024-10-30,2023-24,,,lakhs,8.91,0.77,,,,,,,,current,8.91,0.77
+S1266,Accounts,2025-10-30,2024-25,,,lakhs,1124.6,102.3,,,,,,,,current,1124.6,102.3
